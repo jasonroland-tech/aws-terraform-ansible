@@ -2,7 +2,7 @@
 
 > **Loom walkthrough:** _link coming soon_ · **Status:** built and tested
 
-**AWS Lab 3 of the Lakeview Health cloud engineering series.**
+**Lab 3 of 6 in my AWS Cloud Engineering Projects.**
 
 Lakeview Health sets up its web servers by hand. It takes too long, and no two servers end up the same. This repo builds the servers from code with Terraform, then installs and starts nginx on all three with one Ansible command.
 
@@ -115,7 +115,7 @@ See [LAB-GUIDE.md](LAB-GUIDE.md). Built on [aws-landing-zone](https://github.com
 
 ---
 
-## Lakeview Health cloud engineering series
+## AWS Cloud Engineering Projects
 
 | # | Project | Focus |
 | --- | --- | --- |
