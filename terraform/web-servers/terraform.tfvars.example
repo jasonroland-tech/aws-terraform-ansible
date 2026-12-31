@@ -1,0 +1,4 @@
+# Copy to terraform.tfvars and fill in. terraform.tfvars is never committed.
+ami        = "ami-REPLACE_ME"
+my_ip_cidr = "YOUR_PUBLIC_IP/32"
+key_name   = "ansible-lab-key"

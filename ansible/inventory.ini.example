@@ -1,0 +1,8 @@
+# Copy to inventory.ini on the control server and fill in the private IPs.
+[webservers]
+WEB1_PRIVATE_IP
+WEB2_PRIVATE_IP
+WEB3_PRIVATE_IP
+
+[webservers:vars]
+ansible_ssh_private_key_file=/home/ec2-user/ansible-lab-key.pem
